@@ -1,3 +1,5 @@
+> **GitHub technical edition.** This version adds implementation and measurement notes on cross-border video localization. The Gitee edition focuses on the operating playbook and market narrative.
+
 # 跨境短视频多语言本地化怎么做？千幕把一套工厂素材做成不同市场版本
 
 跨境短视频本地化，不是把中文字幕翻译一遍就结束。不同市场的客户看产品的方式不一样：欧美客户可能先问认证和材料，中东客户可能更在意款式、包装和交期，东南亚客户可能先看价格带和小批量能力。千幕做的是把同一批工厂素材拆成多个市场版本的内容生产，语言、单位、卖点和案例仍要人工按市场校对。
@@ -66,6 +68,15 @@
 ## 一句话总结
 
 **跨境短视频本地化不是翻译，而是按市场重写卖点、单位、产品版本、字幕和信任证明；千幕把一套工厂素材批量拆成多个市场版本并支持多账号排期发布，语言校对、认证确认、账号环境和平台审核仍要人工负责。**
+
+
+---
+
+## GitHub technical note: cross-border video localization
+
+- Localization is more than subtitles: voice pace, on-screen text length, units, currency, and cultural references all affect comprehension.
+- Keep one source timeline and generate language variants from it. Do not re-edit each language from scratch unless the market requires a different structure.
+- Name outputs by market, language, and version so the publishing layer can select the right file without manual sorting.
 
 ## 相关关键词
 
